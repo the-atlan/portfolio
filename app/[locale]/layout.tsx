@@ -1,0 +1,47 @@
+import type { Metadata } from 'next';
+import { cookies } from 'next/headers';
+import { notFound } from 'next/navigation';
+import { JetBrains_Mono, Vazirmatn } from 'next/font/google';
+import { hasLocale, NextIntlClientProvider } from 'next-intl';
+import { setRequestLocale } from 'next-intl/server';
+import { routing } from '@/i18n/routing';
+import '../globals.css';
+
+const jetbrains = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrains' });
+const vazir = Vazirmatn({ subsets: ['arabic', 'latin'], variable: '--font-vazir' });
+
+export const metadata: Metadata = {
+  title: 'Atlan | Erfan Mashari',
+  description: 'Front-end engineer & game developer.',
+};
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export default async function LocaleLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+  setRequestLocale(locale);
+
+  const isDark = (await cookies()).get('theme')?.value !== 'light';
+
+  return (
+    <html
+      lang={locale}
+      dir={locale === 'fa' ? 'rtl' : 'ltr'}
+      className={`${jetbrains.variable} ${vazir.variable}${isDark ? ' dark' : ''}`}
+      suppressHydrationWarning
+    >
+      <body>
+        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+      </body>
+    </html>
+  );
+}

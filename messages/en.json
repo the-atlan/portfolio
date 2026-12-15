@@ -1,0 +1,17 @@
+{
+  "Controls": {
+    "toLight": "Light mode",
+    "toDark": "Dark mode",
+    "language": "Language"
+  },
+  "Home": {
+    "role": "Front-end engineer & game developer",
+    "about": "I build fast web interfaces and real-time multiplayer game backends.",
+    "hint": "Tip: scroll, or just read. Nothing here needs typing."
+  },
+  "Projects": {
+    "shahnameh": "A Shahnameh-inspired 2D card game with a real-time WebSocket backend.",
+    "knight": "A small 2D action game: one knight, many enemies.",
+    "websites": "Earlier web projects, being revived for this portfolio."
+  }
+}
