@@ -35,7 +35,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      dir={locale === 'fa' ? 'rtl' : 'ltr'}
+      dir={'ltr'}
       className={`${jetbrains.variable} ${vazir.variable}${isDark ? ' dark' : ''}`}
       suppressHydrationWarning
     >
