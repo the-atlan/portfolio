@@ -1,23 +1,26 @@
 'use client';
 
+import { Moon, Sun } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import { Switch } from '../ui/switch';
+import { useState } from 'react';
 
-export function ThemeToggle() {
+export function ThemeToggle({ initialDark }: { initialDark: boolean }) {
   const t = useTranslations('Controls');
+  const [dark, setDark] = useState(initialDark);
 
-  function toggle() {
-    const isDark = document.documentElement.classList.toggle('dark');
-    document.cookie = `theme=${isDark ? 'dark' : 'light'}; path=/; max-age=31536000; samesite=lax`;
+  function onChange(next: boolean) {
+    setDark(next);
+    document.documentElement.classList.toggle('dark', next);
+    document.cookie = `theme=${next ? 'dark' : 'light'}; path=/; max-age=31536000; samesite=lax`;
   }
 
   return (
-    <button
-      type="button"
-      onClick={toggle}
-      className="min-h-11 cursor-pointer rounded-lg border border-line px-4 text-sm text-foreground"
-    >
-      <span className="hidden dark:inline">{t('toLight')}</span>
-      <span className="dark:hidden">{t('toDark')}</span>
-    </button>
-  );
+    <Switch
+      checked={dark}
+      onCheckedChange={onChange}
+      checkedIcon={<Moon aria-hidden className="size-4" />}
+      uncheckedIcon={<Sun aria-hidden className="size-4" />}
+    />
+  )
 }

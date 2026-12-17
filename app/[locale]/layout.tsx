@@ -11,8 +11,8 @@ const jetbrains = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrai
 const vazir = Vazirmatn({ subsets: ['arabic', 'latin'], variable: '--font-vazir' });
 
 export const metadata: Metadata = {
-  title: 'Atlan | Erfan Mashari',
-  description: 'Front-end engineer & game developer.',
+  title: 'Erfan Mashari | Atlan',
+  description: 'Front-end engineer.',
 };
 
 export function generateStaticParams() {

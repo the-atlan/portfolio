@@ -1,5 +1,4 @@
 export const projects = [
-  { key: 'shahnameh', dir: 'shahnameh-card-game/', stack: 'Godot · NestJS · WebSockets · Prisma' },
-  { key: 'knight', dir: 'knight-vs-enemies/', stack: 'Godot' },
-  { key: 'websites', dir: 'websites/', stack: 'React · Next.js · Vue · TypeScript' },
+  { key: 'avara', dir: 'avara/', stack: 'Godot · NestJS · WebSockets · Prisma' },
+  { key: 'ghach', dir: 'ghach/', stack: 'React · Next.js · TypeScript · NestJS' },
 ] as const;

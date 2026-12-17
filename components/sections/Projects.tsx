@@ -2,7 +2,7 @@ import { useTranslations } from 'next-intl';
 import { Prompt } from '@/components/terminal/Prompt';
 import { projects } from '@/lib/projects';
 
-export function ProjectList() {
+export function Projects() {
   const t = useTranslations('Projects');
   return (
     <section className="flex flex-col gap-4">
@@ -15,7 +15,7 @@ export function ProjectList() {
           >
             <span dir="ltr" className="basis-60 font-semibold text-accent">{p.dir}</span>
             <div className="min-w-0 flex-1 basis-72">
-              <p>{t(p.key)}</p>
+              <p className="text-sm text-semibold">{t(p.key)}</p>
               <p dir="ltr" className="text-start text-sm text-muted">{p.stack}</p>
             </div>
           </li>

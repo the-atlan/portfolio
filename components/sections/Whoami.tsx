@@ -10,13 +10,13 @@ export function Whoami() {
         <TypedCommand text="whoami" />
       </Prompt>
       <div className="flex flex-col gap-1">
-        <h1 dir="ltr" className="text-5xl font-bold leading-tight tracking-tight sm:text-6xl">
-          Atlan
+        <h1 dir="ltr" className="text-4xl font-bold leading-tight tracking-tight sm:text-4xl">
+          Erfan Mashari
         </h1>
-        <p dir="ltr" className="text-xl text-muted">Erfan Mashari</p>
+        <p dir="ltr" className="text-lg text-muted">Also known as Atlan</p>
       </div>
       <p className="text-xl font-semibold text-accent">{t('role')}</p>
-      <p className="max-w-xl">{t('about')}</p>
+      <p className="text-sm">{t('about')}</p>
     </section>
   );
 }

@@ -5,13 +5,105 @@
     "language": "Language"
   },
   "Home": {
-    "role": "Front-end engineer & game developer",
-    "about": "I build fast web interfaces and real-time multiplayer game backends.",
+    "role": "Front-End Engineer",
+    "about": "Frontend Engineer with 3+ years of experience in React, Next.js, Vue and TypeScript. Cut First Contentful Paint from 7s to 2s, built a UI library used by 20+ developers, and shipped features that helped grow a browser extension to 100k+ users. Also builds backends with NestJS, Prisma and WebSockets.",
     "hint": "Tip: scroll, or just read. Nothing here needs typing."
   },
   "Projects": {
-    "shahnameh": "A Shahnameh-inspired 2D card game with a real-time WebSocket backend.",
-    "knight": "A small 2D action game: one knight, many enemies.",
-    "websites": "Earlier web projects, being revived for this portfolio."
+    "avara": "A Fantasy 2D card game with a real-time WebSocket backend.",
+    "ghach": "A hotel booking website for a client, designed and built end to end by myself."
+  },
+  "Volunteers": {
+    "ucp3-gui": "Front-End Contributor. Built a filter component for an open-source interface for Stronghold Crusader."
+  },
+  "Skills": {
+    "core": "core/",
+    "styling": "styling/",
+    "state": "state/",
+    "data-fetching": "data-fetching/",
+    "testing": "testing/",
+    "build-tools": "build-tools/",
+    "architecture": "architecture/",
+    "backend": "backend/",
+    "also": "also/"
+  },
+  "Languages": {
+    "english": {
+      "text": "English",
+      "level": "fluent"
+    },
+    "russian": {
+      "text": "Russian",
+      "level": "learning"
+    }
+  },
+  "Experiences": {
+    "more": "+{count} more",
+    "less": "show less",
+    "indie": {
+      "dates": "Feb 2026 – Present",
+      "company": "Independent Developer",
+      "role": "Multiplayer Card Game",
+      "metrics": [
+        "Released on Android"
+      ],
+      "bullets": [
+        "Built and released an Android multiplayer card game with a Godot client.",
+        "Developed the real-time backend with NestJS, WebSockets, Prisma, PostgreSQL and TypeScript.",
+        "Designed the ability engine covering triggers, effects, targeting and conditions.",
+        "Designed and built the game's UI/UX in Godot, using AI tools throughout development.",
+        "Added clans and bot opponents for when no human player is available."
+      ]
+    },
+    "devotel": {
+      "dates": "Jul 2025 – Jan 2026",
+      "company": "Devotel (Remote)",
+      "role": "Senior Frontend Developer (React JS)",
+      "metrics": [
+        "Admin panel + client portal",
+        "Role-based access"
+      ],
+      "bullets": [
+        "Built a practice management platform for accounting teams, with an admin panel and a client self-service portal.",
+        "Implemented role-based access control with Firebase across both panels.",
+        "Separated data fetching from UI using a repository/service pattern and TanStack Query hooks.",
+        "Built reusable React and TypeScript components with Zustand, shared across modules."
+      ]
+    },
+    "part": {
+      "dates": "Aug 2023 – Jun 2025",
+      "company": "Part Software Group",
+      "role": "Frontend Developer (Vue JS, Nuxt JS)",
+      "metrics": [
+        "FCP 7s → 2s",
+        "UI library for 20+ devs",
+        "+22% user entry"
+      ],
+      "bullets": [
+        "Cut First Contentful Paint from 7s to 2s using on-demand auto-imports (Unplugin) to reduce the initial bundle.",
+        "Built and maintained a UI component library tested with Vitest and Jest, used by 20+ developers.",
+        "Engineered Vue micro-frontends that deploy independently.",
+        "Led monorepo adoption from decision through implementation.",
+        "Wrote a Vite plugin that turns SVG files into inline components at build time.",
+        "Applied Clean Architecture and SOLID principles to micro apps.",
+        "Increased user entry by 22% through SEO improvements."
+      ]
+    },
+    "afl": {
+      "dates": "Dec 2021 – Sep 2022",
+      "company": "App For Language (Remote)",
+      "role": "Frontend Developer (React JS, Chrome Extension)",
+      "metrics": [
+        "100k+ users",
+        "60% faster responses",
+        "−18% churn"
+      ],
+      "bullets": [
+        "Migrated a Chrome extension to TypeScript and delivered features that grew its users to 100k+.",
+        "Added caching that made responses display 60% faster.",
+        "Improved UI/UX, reducing churn by 18% and raising purchases by 10%.",
+        "Developed React affiliate panels for partner onboarding and tracking."
+      ]
+    }
   }
 }
