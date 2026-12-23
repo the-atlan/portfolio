@@ -3,7 +3,7 @@ import { cookies } from 'next/headers';
 import { notFound } from 'next/navigation';
 import { JetBrains_Mono, Vazirmatn } from 'next/font/google';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
-import { setRequestLocale } from 'next-intl/server';
+import { getMessages, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import '../globals.css';
 
@@ -12,7 +12,7 @@ const vazir = Vazirmatn({ subsets: ['arabic', 'latin'], variable: '--font-vazir'
 
 export const metadata: Metadata = {
   title: 'Erfan Mashari | Atlan',
-  description: 'Front-end engineer.',
+  description: 'Software engineer.',
 };
 
 export function generateStaticParams() {
@@ -32,6 +32,8 @@ export default async function LocaleLayout({
 
   const isDark = (await cookies()).get('theme')?.value !== 'light';
 
+  const messages = await getMessages();
+
   return (
     <html
       lang={locale}
@@ -40,7 +42,7 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <body>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider messages={messages}>{children}</NextIntlClientProvider>
       </body>
     </html>
   );

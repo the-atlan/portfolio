@@ -1,0 +1,9 @@
+.game-btn {
+  border-style: solid;
+  border-width: 24px;                 
+  border-image: url('/ui/avara/button-sheet.webp') 24 fill / 24px / 0 stretch;
+  background: none;
+  padding: 4px 16px;                
+  color: #f3e6c4;
+  cursor: pointer;
+}

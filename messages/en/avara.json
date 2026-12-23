@@ -1,0 +1,13 @@
+{
+    "Avara": {
+        "title": "Avara",
+        "description": "A multiplayer mythological card game for Android, independently designed and developed from the ground up.",
+        "welcome": {
+            "title": "Welcome to Avara!",
+            "description": "This page is still a work in progress. Light mode is turned off here, because the page follows Avara's own style, and I'd recommend turning the sound on for the full feel. For now, the only thing that works is the download link so you can play the game. Thanks for stopping by!"
+        },
+        "download": "Download",
+        "releases": "Releases",
+        "close": "Close"
+    }
+}

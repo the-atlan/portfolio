@@ -16,7 +16,7 @@ export function Whoami() {
         <p dir="ltr" className="text-lg text-muted">Also known as Atlan</p>
       </div>
       <p className="text-xl font-semibold text-accent">{t('role')}</p>
-      <p className="text-sm">{t('about')}</p>
+      <p className="w-9/12 text-sm text-justify">{t('about')}</p>
     </section>
   );
 }
